@@ -353,7 +353,7 @@ def write_zero_extent(path: str, offset: int, length: int) -> None:
 
 def assert_storage_layout(harness: Harness, fixture: Fixture, auto_aio: str) -> None:
     manifest = harness.manifest()
-    require(manifest["version"] == 3 and len(manifest["storages"]) == 6, "manifest lacks explicit storage identities")
+    require(manifest["version"] == 4 and len(manifest["storages"]) == 6, "manifest lacks explicit storage identities")
     values = inventory(fixture)
     rows = {row["lv_name"].strip(): row for row in fixture.lvs()}
     pools = [value for value in manifest["storages"].values() if value["type"] == "lvm-thin"]
