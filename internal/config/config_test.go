@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
+	"go.yaml.in/yaml/v4"
 	"golang.org/x/crypto/ssh"
-	"gopkg.in/yaml.v3"
 )
 
 func TestIndexesMatchSlicesAndLookupFallback(t *testing.T) {
@@ -177,7 +177,7 @@ func TestFormerNamedMapSyntaxIsRejected(t *testing.T) {
 		"name: x\nrouters: [{name: r, interfaces: [{name: lan, vlans: {10: {}}}]}]\n",
 	}
 	for i, doc := range docs {
-		if _, _, err := Parse([]byte(doc), t.TempDir(), nil); err == nil || !strings.Contains(err.Error(), "cannot unmarshal !!map") {
+		if _, _, err := Parse([]byte(doc), t.TempDir(), nil); err == nil || !strings.Contains(err.Error(), "cannot construct !!map") {
 			t.Errorf("case %d: old map syntax error = %v", i, err)
 		}
 	}
