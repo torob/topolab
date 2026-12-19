@@ -23,13 +23,13 @@ from typing import Any, Callable, Iterable, Iterator, Mapping, Sequence
 
 
 REPOSITORY = Path(__file__).resolve().parents[1]
-IMAGE_RELEASE = "20260720"
+IMAGE_RELEASE = "20261212"
 IMAGE_NAME = "ubuntu-26.04-server-cloudimg-amd64.img"
 IMAGE_URL = (
     "https://cloud-images.ubuntu.com/releases/server/26.04/"
     f"release-{IMAGE_RELEASE}/{IMAGE_NAME}"
 )
-IMAGE_SHA256 = "117816726abbdefc5ef3e38902e81a76f1c76c3610e709999d0885f9d5d9b477"
+IMAGE_SHA256 = "3deac6366b7ab3a2f0c60e96292362ec707ea245c8a5d3cbdff02f5afaa6f1c0"
 SSH_OPTIONS = (
     "-o",
     "BatchMode=yes",

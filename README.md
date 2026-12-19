@@ -409,7 +409,7 @@ file under `/var/tmp`, a loop PV, and a `tlsnap-*` VG, and removes them at the
 end.
 
 The VM suites automatically download the official Ubuntu 26.04 amd64 cloud
-image from pinned release `20260720`, verify its SHA-256, and cache it under
+image from pinned release `20261212`, verify its SHA-256, and cache it under
 `${XDG_CACHE_HOME:-$HOME/.cache}/topolab-e2e/`, never in the checkout. Set
 `TOPOLAB_TEMPLATE` to use another compatible image, `TOPOLAB_BINARY` to select
 the executable, or `TOPOLAB_E2E_KEEP=1` to retain a successful temporary run.
